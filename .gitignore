@@ -6,3 +6,5 @@ src-tauri/gen/
 *.log
 
 TuxCraft.exe
+cli/target/
+out/
